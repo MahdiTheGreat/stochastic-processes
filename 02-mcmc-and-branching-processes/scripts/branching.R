@@ -29,7 +29,7 @@ sum(simlist==0)/n
 branch(10,1/4)	
 			curve((1-sqrt(1-4*x*(1-x)))/(2*(1-x)),0,1/2,xlab="p",ylab="Extinction probability")
 		
-## Example in class a= (1/6,1/3,1/2)		
+## Discrete offspring distribution example: a = (1/6, 1/3, 1/2)		
 			branch <- function(n) {
 	z <- c(1,rep(0,n))
 	for (i in 2:(n+1)) {
